@@ -277,7 +277,7 @@ button {
   width: 30px;
   height: 30px;
   object-fit: contain;
-  opacity: 0.64;
+  opacity: 1;
   transform: scale(0.9);
   filter:
     drop-shadow(0 0 7px rgba(255, 211, 34, 0.8))
