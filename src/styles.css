@@ -197,7 +197,7 @@ button {
   grid-template-columns: repeat(10, 1fr);
   grid-template-rows: repeat(10, 1fr);
   overflow: hidden;
-  border: 1px solid #6b6254;
+  border: 1px solid #000000;
   border-radius: 12px;
   background: #f7eddb;
   box-shadow:
