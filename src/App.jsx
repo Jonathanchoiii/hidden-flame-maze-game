@@ -6,7 +6,7 @@ const REWARD_COUNT = 5;
 const MIN_ROUTE_LENGTH = 30;
 const MAX_ROUTE_LENGTH = 58;
 const MAX_ROUTE_ATTEMPTS = 700;
-const WALL_COLOR = "rgba(0, 0, 0, 0.8)";
+const WALL_COLOR = "rgba(0, 0, 0, 0.6)";
 
 const fallbackRoute = [
   [0, 0],
